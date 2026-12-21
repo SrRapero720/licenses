@@ -1,23 +1,14 @@
 # INTRODUCCTION
-All my mods (and rarely some other projects) are All-Rights-Reserved (no license file) or Polyform Strict License,
-by default, those licenses are very restrictive and doesn't let other people mess with my stuff and do nasty things
-like give support to TLauncher (eww). But I still want good actors to do fancy and amazing stuff with my code. So
-I present to you my own made license: Java Redistribution and Personal Authorization License, or in short: J-RAP License
-(technically is JRPA but for practical purposes I named it J-RAP license)
+My mods are not open source, are public source, you can use my code for fair use (education, integrations, etc) its a lie of
+the modding community who has never asked a lawyer that "reading an ARR source to learn is not useful because you can't use anything"
+which is a blatant lie.
 
-# WHAT IS A J-RAP LICENSE
-Its a very simple and practical license that I (and only I can) grant to other developers to have right to modify and
-redistribute my code under certain conditions, its free and for everyone who wants to make cool stuff, at the cost
-of contact me via [Discord](https://discord.gg/PGCHbFtKXt).
+Saying that, Want to say that I want let people fork my projects for fair reasons (like a port to 1.12.2 or 1.7.10), but I don't want
+forks of people removing my TLauncher restrictions or micro-forks for 2 fixes mant to be a point farming. Thats why I (a lawyer) made these custom licenses, no longer needs my authorization to be done, just read the license, follow the requeriments and thats it!.
 
-AGAIN, ONLY CAN I GRANT IT.
+# LICENSE OF THE LICENSES
+You can use it, but not modify the clauses, only the platforms and the required notice, if you need a custom license ask me via [Discord](https://discord.gg/PGCHbFtKXt). If i decease, all my projects and licenses switch to Public Domain with no exceptions (unless I remove/update this section), nobody on my bloodline knows how to claim and neither cares of them, so you can fork whatever you want if that was the case.
 
-This license must not be included on the forked project repository, because is not a end-user license, its a dev-to-dev
-license /I grant to You a license). Include the license doesn't means I granted it to you. To validate if someone has a 
-license granted by me, check the list below.
-
-# GRANTED LICENSES
-|          GRANTED USER (GITHUB)         |                     PROJECT (ORIGINAL)                    |                               PROJECT (FORK)                               | LICENSE STATUS |  LICENSE NAME |
-|:--------------------------------------:|:---------------------------------------------------------:|:--------------------------------------------------------------------------:|:--------------:|:-------------:|
-| [Toshayo](https://github.com/Toshayo/) | [WaterFrames](https://github.com/SrRapero720/waterframes) | [WaterFramesBackported](https://github.com/Toshayo/WaterFramesBackported)  |     ACTIVE     | J-RAP LICENSE |
-| [Mc-andan](https://github.com/Mc-andan/) | [Chloride](https://github.com/SrRapero720/EmbeddiumPlus) | [EmbeddiumPlus](https://github.com/Mc-andan/EmbeddiumPlus)  |     REVOKED     | J-RAP LICENSE |
+# LEGACY J-RAP LICENSE
+J-RAP License is my first made license, used on [WaterFramesBackported](https://github.com/Toshayo/WaterFramesBackported) by Toshayo, is
+currently ACTIVE, until it jumps to the v3 and the new license, this text stays in record.
